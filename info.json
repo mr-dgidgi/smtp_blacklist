@@ -1,0 +1,17 @@
+{
+    "title": "SMTP blackList monitoring",
+    "name": "smtp_blacklist",
+    "description": "Check pr\u00e9sents:\nsmtp_blacklist.py",
+    "version": "1.2.0",
+    "version.packaged": "1.2.0",
+    "version.min_required": "2.3.0",
+    "version.usable_until": null,
+    "author":"Ghislain Leblanc",
+    "download_url": "https://lab.openevents.fr/supervision/checkmk/packages/smtp_blacklist",
+    "files": {
+        "agents": [
+            "custom\/smtp_blacklist\/lib\/local\/smtp_blacklist.py"
+        ]
+    }
+
+}
